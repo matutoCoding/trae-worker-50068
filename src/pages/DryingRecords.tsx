@@ -197,8 +197,8 @@ export default function DryingRecords() {
               <BarChart
                 data={Array.from(poolGrouped.entries()).map(([pid, recs]) => ({
                   name: brinePools.find(p => p.id === pid)?.name?.replace(/东场.池|西场.池/, '') ?? pid,
-                  7日日均: +(recs.slice(-7).reduce((s, r) => s + r.evaporation, 0) / Math.min(recs.length, 7)).toFixed(1),
-                  30日日均: +(recs.reduce((s, r) => s + r.evaporation, 0) / recs.length).toFixed(1),
+                  '7日日均': +(recs.slice(-7).reduce((s, r) => s + r.evaporation, 0) / Math.min(recs.length, 7)).toFixed(1),
+                  '30日日均': +(recs.reduce((s, r) => s + r.evaporation, 0) / recs.length).toFixed(1),
                 }))}
                 margin={{ top: 5, right: 10, left: -10, bottom: 30 }}
               >

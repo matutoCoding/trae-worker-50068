@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import {
   BarChart3, TrendingUp, DollarSign, Package, Users,
   ArrowUpRight, ArrowDownRight, ShoppingCart, Building2,
-  Calendar, Award, PieChart, Target, Activity, LineChart as LineChartIcon,
+  Calendar, Award, Target, Activity, LineChart as LineChartIcon,
 } from 'lucide-react'
 import {
   BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip,
